@@ -1,4 +1,5 @@
-Welcome to the Team-18-OOP-N03
+Welcome to the Team-18-OOP-N03.
+
 Bài tập 1. Xây dựng ứng dụng quản lý khách sạn.
 Yêu cầu:
 - Giao diện cửa sổ JavaFX.
